@@ -25,6 +25,7 @@
     - <strong align="justify">06.2.2)**The Doctype Of The HTML Version 5 (HTMLV5) Is: &lt;!DOCTYPE html&gt;</Strong>
   
 -------------------------------------------------------------------------------------------
+
   <table align="center">
     <tr>
       <td>
